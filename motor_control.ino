@@ -1,4 +1,4 @@
-int speed = 150;
+int speed = 180;
 
 void setup() {
   Serial.begin(9600);
